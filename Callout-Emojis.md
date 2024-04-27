@@ -6,21 +6,6 @@ Use emojis as callout icons, with skin tones!
 
 _Note: you can use the [Obsidian Style Settings plugin](https://github.com/mgmeyers/obsidian-style-settings) to easily switch between skin tones._
 
-## Table of Contents
-- [Usage](#callout-emojis-usage)
-- [List of emojis](#list-of-emojis)
-  - [Activities](#activities)
-  - [Animals & nature](#animals--nature)
-  - [Food & drink](#food--drink)
-  - [Objects](#objects)
-  - [Symbols](#symbols)
-  - [Travel & places](#travel--places)
-  - [People & body](#people--body)
-  - [Smileys & emotion](#smileys--emotion)
-  - [Miscellaneous](#miscellaneous)
-- [Showcase](#showcase)
-- [Extending emojis](#extending-emojis)
-
 ### [Usage](#callout-emojis-usage)
 
 In Obsidian, callouts can be created by giving a _type identifier_ such as `[!info]` to the first line of a blockquote such as:
