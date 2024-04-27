@@ -19,6 +19,6 @@ cp obsidian-prime-snippets/*.css <path/to/your/vault>/.obsidian/snippets
 - [Callout Emojis](https://github.com/rivea0/obsidian-prime-snippets/wiki/Callout-Emojis)
 - [Gradient Frames](https://github.com/rivea0/obsidian-prime-snippets/wiki/Gradient-Frames)
 
-#### License
+### License
 
 GPLv3
